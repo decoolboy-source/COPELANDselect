@@ -1,6 +1,6 @@
 # COPELANDselect — Chọn máy nén Copeland (PWA)
 
-Ứng dụng web (PWA) chọn máy nén lạnh Copeland (ZX) theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo công suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
+Ứng dụng web (PWA) chọn máy nén lạnh Copeland (ZX) theo nhiệt độ ngưng tụ / bay hơi, tra theo model hoặc theo năng suất lạnh. Chạy **offline** sau lần mở đầu tiên, có giỏ chọn
 thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 - Địa chỉ: https://decoolboy-source.github.io/COPELANDselect/
@@ -25,7 +25,7 @@ ZX biến tần, ZX microchannel, tính năng ZX, checklist khởi động (tick
 quá nhiệt / quá lạnh, các dòng cụm máy Copeland khác.
 
 Nguồn: brochure "Copeland Compressors and Condensing Units for Refrigeration Applications" (2023) và
-phiếu "System start-up and operational check sheet" của cụm máy ZX. Khoá localStorage:
+phiếu "System start-up and operational check sheet" của cụm máy ZX. Khóa localStorage:
 `COPELANDselect:hbChecks` (checklist).
 
 ## Cấu trúc thư mục
@@ -63,8 +63,8 @@ Repo GitHub `decoolboy-source/COPELANDselect`, GitHub Pages từ nhánh `main`, 
 App chạy tại `/COPELANDselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `COPELANDselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `COPELANDselect:`.
+- Cache tên `COPELANDselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `COPELANDselect:`.
 - File xuất dữ liệu `COPELANDselect_YYYYMMDD.json` (`app: "COPELANDselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -88,5 +88,5 @@ Thêm tab **Sổ tay** (handbook.js + handbook-data.js), thanh dưới thành 3 
 
 ### 2026-11-26.1 — bản đầu `COPELANDselect-v1`
 
-Tách từ MCselect: chỉ dữ liệu Copeland (ZX Series), ẩn bước chọn hãng, đánh số lại các bước 1–5; khoá lưu trữ, cache,
+Tách từ MCselect: chỉ dữ liệu Copeland (ZX Series), ẩn bước chọn hãng, đánh số lại các bước 1–5; khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `COPELANDselect`.

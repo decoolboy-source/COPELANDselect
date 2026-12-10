@@ -110,7 +110,7 @@ const HB_CARDS = [
           ["ZXV065", "2.58", "6.20", "7.87"], ["ZXV085", "3.27", "7.85", "9.97"], ["ZXV130", "4.05", "10.08", "14.38"],
           ["ZXLV030", "0.92", "2.30", "3.01"], ["ZXLV040", "1.16", "2.91", "3.81"], ["ZXLV050", "1.41", "3.81", "5.12"],
         ],
-        note: ["Điều kiện: môi trường 32 °C; MT −10 °C, LT −35 °C; gas về 5 °C; 50 Hz; R404A. Mã điện 4XD, 4XK, 5XJ.", "Conditions: ambient 32 °C; MT −10 °C, LT −35 °C; return gas 5 °C; 50 Hz; R404A. Motor codes 4XD, 4XK, 5XJ."] },
+        note: ["Điều kiện: môi trường 32 °C; MT −10 °C, LT −35 °C; hơi hút về 5 °C; 50 Hz; R404A. Mã điện 4XD, 4XK, 5XJ.", "Conditions: ambient 32 °C; MT −10 °C, LT −35 °C; return gas 5 °C; 50 Hz; R404A. Motor codes 4XD, 4XK, 5XJ."] },
     ],
   },
   {
@@ -137,7 +137,7 @@ const HB_CARDS = [
     blocks: [
       { type: "list", items: [
         ["Máy nén scroll Copeland + bộ điều khiển tốc độ quạt + dàn ngưng tối ưu + thuật toán điều khiển riêng.", "Copeland scroll + fan speed controller + optimised condenser + control algorithms."],
-        ["Tuỳ chọn Digital (điều chỉnh tải) và phun hơi EVI để tăng hiệu suất, nhất là nhiệt độ thấp.", "Digital modulation and EVI vapour injection options raise efficiency, especially at low temp."],
+        ["Tùy chọn Digital (điều chỉnh tải) và phun hơi EVI để tăng hiệu suất, nhất là nhiệt độ thấp.", "Digital modulation and EVI vapour injection options raise efficiency, especially at low temp."],
         ["Bộ điều khiển có bảo vệ và chẩn đoán lỗi, giúp giảm chi phí bảo trì.", "Controller with protection and diagnostics to cut maintenance cost."],
         ["Áo cách âm máy nén giảm ồn và rung; thân máy mỏng, nhẹ, lắp được nơi chật.", "Compressor sound jacket cuts noise and vibration; slim, light cabinet for tight spaces."],
         ["Cổng RS485 kết nối Dixell XWeb để giám sát thời gian thực.", "RS485 port for Dixell XWeb real-time monitoring."],
@@ -164,7 +164,7 @@ const HB_CARDS = [
           ["Hút chân không 3 lần (triple evacuation)", "Triple evacuation"],
           ["Ghi số đo đồng hồ micron và kết quả giữ chân không", "Record micron gauge reading and hold result"],
         ] },
-        { title: ["Nạp gas & kiểm tra", "Charge & checks"], items: [
+        { title: ["Nạp môi chất & kiểm tra", "Charge & checks"], items: [
           ["Ghi loại môi chất và tổng lượng nạp (kg)", "Record refrigerant and total charge (kg)"],
           ["Kính xem lỏng trong (không bọt)", "Sight glass clear"],
           ["Quạt dàn lạnh chạy", "Evaporator fans running"],
@@ -191,8 +191,8 @@ const HB_CARDS = [
       { type: "table",
         head: [["Đại lượng", "Quantity"], ["Cách tính", "How"], ["Đo ở đâu", "Where"]],
         rows: [
-          [["Độ quá nhiệt máy nén (SH)", "Compressor superheat (SH)"], ["T1 − Tbh(P1)", "T1 − Tsat(P1)"], ["T1: nhiệt độ ống hút sát máy nén; P1: áp suất hút, đổi ra nhiệt độ bão hoà theo bảng P-T", "T1: suction line temp at compressor; P1: suction pressure → saturation temp from P-T chart"]],
-          [["Độ quá lạnh (SC)", "Subcooling (SC)"], ["Tbh(P2) − T2", "Tsat(P2) − T2"], ["P2: áp suất đường lỏng, đổi ra nhiệt độ bão hoà; T2: nhiệt độ ống lỏng trước van tiết lưu", "P2: liquid line pressure → saturation temp; T2: liquid line temp before the TXV"]],
+          [["Độ quá nhiệt máy nén (SH)", "Compressor superheat (SH)"], ["T1 − Tbh(P1)", "T1 − Tsat(P1)"], ["T1: nhiệt độ ống hút sát máy nén; P1: áp suất hút, đổi ra nhiệt độ bão hòa theo bảng P-T", "T1: suction line temp at compressor; P1: suction pressure → saturation temp from P-T chart"]],
+          [["Độ quá lạnh (SC)", "Subcooling (SC)"], ["Tbh(P2) − T2", "Tsat(P2) − T2"], ["P2: áp suất đường lỏng, đổi ra nhiệt độ bão hòa; T2: nhiệt độ ống lỏng trước van tiết lưu", "P2: liquid line pressure → saturation temp; T2: liquid line temp before the TXV"]],
         ] },
       { type: "list", items: [
         ["Độ quá nhiệt máy nén mục tiêu theo phiếu của hãng: 10–20 K.", "Target compressor superheat per the maker's sheet: 10–20 K."],
@@ -211,7 +211,7 @@ const HB_CARDS = [
           [["ZX lớn (ZXD/ZXLD 9–20 HP)", "Large ZX (ZXD/ZXLD 9–20 HP)"], ["Mở rộng ZX cho hệ lạnh quy mô lớn", "Extends ZX to large-scale refrigeration"]],
           ["KHZ", ["Cụm máy scroll trong nhà; máy nén ZB (MT) hoặc ZSI (MT mở rộng)", "Indoor scroll unit; ZB (MT) or ZSI (extended MT) compressors"]],
           ["KHZ LVL", ["Cụm máy scroll phun hơi trong nhà cho nhiệt độ thấp, kèm đủ phụ kiện hệ thống", "Indoor vapour-injection scroll unit for low temp, full system components"]],
-          [["F-Series", "F-Series"], ["Cụm máy scroll trong nhà gọn; bản tối ưu môi trường nóng (vùng Vịnh) và ôn hoà", "Compact indoor scroll; high-ambient (Gulf) and mid-ambient versions"]],
+          [["F-Series", "F-Series"], ["Cụm máy scroll trong nhà gọn; bản tối ưu môi trường nóng (vùng Vịnh) và ôn hòa", "Compact indoor scroll; high-ambient (Gulf) and mid-ambient versions"]],
           [["Bán kín Discus (S/H)", "Semi-hermetic Discus"], ["Cụm máy cao cấp dùng máy nén Copeland Discus, có điện tử chẩn đoán; có bản 2 cấp", "Premium Discus units with diagnostics; two-stage versions available"]],
           [["Giải nhiệt nước", "Water-cooled"], ["Dàn ngưng ống lồng (co-axial) hoặc ống chùm (shell & tube); dễ vệ sinh", "Co-axial or shell-and-tube condenser; easy to clean"]],
           [["Cụm nhiều máy nén (rack)", "Multi-compressor rack"], ["Quản lý dầu, điện tử bảo vệ và chẩn đoán tích hợp — cho siêu thị", "Oil management, integrated protection and diagnostics — for supermarkets"]],
